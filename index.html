@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d29">
+<title>For Sonakshi — My Angrybird ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--pink:#ff9fc8;--peach:#ffd5b5;--ink:#170d29;--glass:rgba(255,255,255,.085)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:#fff7fb;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:
+radial-gradient(ellipse at 12% 8%,#7e3d83 0,transparent 36%),
+radial-gradient(ellipse at 90% 38%,#9e426d 0,transparent 32%),
+radial-gradient(ellipse at 50% 100%,#3d285d 0,transparent 42%),
+linear-gradient(145deg,#120b22,#251235 60%,#351638)}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:blink 3s infinite ease-in-out alternate}
+@keyframes blink{to{opacity:.15;transform:scale(.5)}}
+.float{position:fixed;bottom:-35px;pointer-events:none;z-index:5;animation:rise linear forwards;filter:drop-shadow(0 3px 8px #ff9fc855)}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:15px clamp(18px,5vw,64px);background:#160d28a8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff13}
+.brand{font-weight:700;letter-spacing:1px;color:#ffe0ef}.brand span{color:var(--pink)}
+nav a{color:#f7dce9;text-decoration:none;font-size:12px;margin-left:18px;opacity:.85}nav a:hover{color:white}
+main{width:min(100% - 32px,1000px);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 0 70px;position:relative}
+.hero-inner{max-width:760px}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:9px 15px;border:1px solid #ffffff2c;border-radius:99px;background:#ffffff0d;color:#ffd4e7;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600}
+h1{font-size:clamp(58px,12vw,116px);line-height:.94;margin:25px 0 12px;letter-spacing:-3px}
+h1 .name{background:linear-gradient(100deg,#fff1f7,#ff9fc8 48%,#ffd7b4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-family:'Playfair Display',serif;font-size:clamp(19px,3.2vw,27px);color:#f8cce0;margin:18px 0}
+.nickname{display:inline-block;margin:14px 0 20px;padding:11px 19px;border-radius:15px;background:linear-gradient(110deg,#ffb4d22a,#ffd5b51c);border:1px solid #ffc6df55;color:#ffe5f0;font-weight:700}
+.lead{max-width:590px;margin:12px auto;color:#e8d7e5;line-height:1.85;font-size:15px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{border:0;border-radius:99px;padding:14px 21px;font:700 13px 'DM Sans';cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.primary{color:#35152e;background:linear-gradient(100deg,#ffb5d2,#ffe0bb);box-shadow:0 10px 32px #ff9fc833}
+.secondary{color:#ffe5f1;background:#ffffff0c;border:1px solid #ffffff35}
+.scroll{position:absolute;bottom:22px;color:#d8b7ca;font-size:10px;letter-spacing:3px}
+section{padding:85px 0}
+.section-tag{text-align:center;color:#ffb7d3;font-size:11px;text-transform:uppercase;letter-spacing:3px}
+h2{text-align:center;font-size:clamp(34px,6vw,53px);margin:12px 0 14px}
+.section-intro{text-align:center;max-width:570px;margin:0 auto 35px;color:#ddcadd;line-height:1.8;font-size:14px}
+.glass{background:var(--glass);border:1px solid #ffffff20;border-radius:26px;box-shadow:0 20px 60px #09051240;backdrop-filter:blur(14px)}
+.note{max-width:760px;margin:auto;padding:clamp(24px,5vw,48px);position:relative}
+.note:before{content:"“";position:absolute;top:-14px;left:20px;font:100px 'Playfair Display';color:#ffb4d22b}
+.note p{position:relative;color:#f6e8f0;line-height:2;font-size:15px;margin:0 0 16px}
+.note .sign{color:#ffc1d9;font-family:'Playfair Display',serif;font-size:22px;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{padding:25px 22px;min-height:190px;transition:.3s}
+.tile:hover{transform:translateY(-6px);border-color:#ffb7d355}
+.tile .emoji{font-size:30px}.tile h3{font:600 20px 'Playfair Display';margin:15px 0 8px;color:#ffe1ed}
+.tile p{font-size:13px;line-height:1.7;color:#d9c6d8;margin:0}
+.surprise-wrap{text-align:center;padding:clamp(25px,5vw,50px)}
+.envelope{font-size:60px;margin:8px}
+#secret{display:none;max-width:570px;margin:25px auto 0;padding:22px;border-radius:20px;background:#ffb7d214;border:1px solid #ffb7d344;color:#ffeaf3;line-height:1.9;animation:appear .5s ease}
+#secret.show{display:block}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.reasons{max-width:700px;margin:auto;display:grid;gap:12px}
+.reason{padding:17px 20px;display:flex;gap:15px;align-items:center;color:#f4e3ed;font-size:14px}
+.reason b{color:#ffc3da;font-size:18px}
+.final{padding:75px 20px 95px;text-align:center}
+.final .big{font-size:clamp(35px,7vw,65px);font-family:'Playfair Display';line-height:1.2}
+.final p{color:#dfc9dc;line-height:1.8}
+footer{text-align:center;padding:22px;color:#b99bb5;font-size:11px;border-top:1px solid #ffffff12}
+#top{position:fixed;right:18px;bottom:18px;width:43px;height:43px;border:1px solid #ffffff30;border-radius:50%;background:#ffffff18;color:white;cursor:pointer;display:none;z-index:8}
+@media(max-width:700px){nav{padding:13px 17px}nav .links a{margin-left:10px;font-size:10px}.cards{grid-template-columns:1fr}.tile{min-height:0}.hero{padding-top:125px}section{padding:65px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<nav><div class="brand">little <span>♡</span> moments</div><div class="links"><a href="#letter">LETTER</a><a href="#memories">VIBES</a><a href="#wish">WISH</a></div></nav>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">✦ a tiny surprise made just for you ✦</div>
+<h1><span class="name">Sonakshi</span></h1>
+<div class="subtitle">A whole new year, a million new smiles.</div>
+<div class="nickname">My Angrybird 🥰❤</div>
+<p class="lead">Some people make ordinary days feel special just by being in them. This little corner of the internet is for one of those people — YOU. 💗</p>
+<div class="actions"><a class="btn primary" href="#letter">Read your letter 💌</a><button class="btn secondary" id="musicBtn" type="button">♫ Play a little sparkle</button></div>
+</div><div class="scroll">SCROLL DOWN · THERE'S MORE ♡</div></section>
+<section id="letter"><div class="section-tag">from my heart</div><h2>A letter for you</h2><p class="section-intro">Not a fancy gift, just a few words to remind you how much your friendship means.</p>
+<div class="glass note"><p>Dear Sonakshi,</p><p>Happy New Year, My Angrybird! 🥰❤ I hope 2027 brings you countless reasons to smile, exciting new adventures, peaceful days and all the happiness you deserve.</p><p>Thank you for every laugh, every random conversation, every silly moment and all the memories that make our friendship special. Keep being your unique, wonderful, slightly angrybird self. 😂</p><p>Whatever this year brings, I hope you always believe in yourself and never stop chasing the things that make you happy.</p><p>Here's to more masti, more memories and another year of our friendship. ✨</p><div class="sign">Always keep smiling, Angrybird! ♡</div></div></section>
+<section id="memories"><div class="section-tag">friendship things</div><h2>Our kind of magic ✨</h2><p class="section-intro">The little things are often the biggest things.</p>
+<div class="cards">
+<div class="glass tile"><div class="emoji">😂</div><h3>Endless laughter</h3><p>May we never run out of silly jokes, random talks and reasons to laugh.</p></div>
+<div class="glass tile"><div class="emoji">🫶</div><h3>Always cheering</h3><p>May you always have someone reminding you that you can do amazing things.</p></div>
+<div class="glass tile"><div class="emoji">🌷</div><h3>New memories</h3><p>More happy moments, little adventures and stories we'll remember for years.</p></div>
+</div></section>
+<section><div class="section-tag">three little reminders</div><h2>Don't ever forget…</h2><div class="reasons">
+<div class="glass reason"><b>01</b> You are capable of more than you realise. 🌟</div>
+<div class="glass reason"><b>02</b> Your smile and your happiness matter. 💗</div>
+<div class="glass reason"><b>03</b> You deserve a year full of good things. 🦋</div>
+</div></section>
+<section id="wish"><div class="section-tag">one last surprise</div><h2>Open when you're ready 💌</h2><div class="glass surprise-wrap">
+<div class="envelope">💌</div><p class="section-intro">Psst… there's one more tiny message waiting for you.</p>
+<button class="btn primary" id="openSecret" type="button">Tap to open your surprise ♡</button>
+<div id="secret">ANGRYBIRD ALERT! 🚨😂<br>Official 2027 mission: keep smiling, keep shining, achieve your dreams and don't forget to save some time for our legendary bakwaas!<br><strong>Happy New Year, Sonakshi! 🥰❤</strong></div>
+</div></section>
+<div class="final"><div class="big">New year.<br>Same amazing you. ♡</div><p>Wishing you a beautiful 2027, Sonakshi.</p><div style="font-size:25px;margin-top:20px">✨ 🥰 💗 🦋 ✨</div></div>
+</main>
+<footer>Made with lots of friendship & a little extra sparkle · For Sonakshi ♡</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<85;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.animationDuration=(2+Math.random()*4)+'s';sky.appendChild(s)}
+function floatHeart(){let e=document.createElement('span');e.className='float';e.textContent=['♡','✦','💗','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(13+Math.random()*19)+'px';e.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),14000)}
+setInterval(floatHeart,1100);
+document.getElementById('openSecret').addEventListener('click',()=>{let s=document.getElementById('secret');s.classList.toggle('show');document.getElementById('openSecret').textContent=s.classList.contains('show')?'Close your surprise ♡':'Tap to open your surprise ♡'});
+const topBtn=document.getElementById('top');window.addEventListener('scroll',()=>topBtn.style.display=scrollY>500?'block':'none');topBtn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+// A tiny original chime-like melody made with Web Audio; starts only after the visitor taps.
+let playing=false,ctx;document.getElementById('musicBtn').addEventListener('click',async()=>{const b=document.getElementById('musicBtn');if(playing){playing=false;b.textContent='♫ Play a little sparkle';return}try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();playing=true;b.textContent='♫ Sparkles are playing · tap to stop';const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,783.99];let start=ctx.currentTime+.05;notes.forEach((f,i)=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,start+i*.24);g.gain.exponentialRampToValueAtTime(.045,start+i*.24+.03);g.gain.exponentialRampToValueAtTime(.0001,start+i*.24+.2);o.connect(g);g.connect(ctx.destination);o.start(start+i*.24);o.stop(start+i*.24+.22)});setTimeout(()=>{if(playing){playing=false;b.textContent='♫ Play a little sparkle'}},2200)}catch(e){b.textContent='Audio not supported here'}})
+</script>
+</body>
+</html>
